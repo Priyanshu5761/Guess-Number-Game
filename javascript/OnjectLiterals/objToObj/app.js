@@ -1,0 +1,1 @@
+const classInfo={priyanshu:{grade:"A",city:"Lucknow"},himanshu:{grade:"B",city:"Gonda"},khushi:{grade:"O",city:"Gonda"}};

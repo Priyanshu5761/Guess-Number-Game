@@ -1,0 +1,51 @@
+/* Styles for the parent container */
+.container {
+    margin: 0; /* Removes any default margin */
+    padding: 0; /* Removes any default padding */
+    height: 100vh; /* Makes the container fill the entire viewport height */
+    display: grid; /* Enables CSS Grid layout */
+    grid-template-columns: repeat(12, 1fr); /* Divides the container into 12 equal-width columns */
+    grid-template-rows: repeat(12, 1fr); /* Divides the container into 12 equal-height rows */
+    grid-gap: 10px; /* Adds spacing between grid items */
+}
+
+/* General styles for all div elements inside the container */
+.container div {
+    background-color: pink; /* Sets the background color of each section to pink */
+    font-size: 1.5rem; /* Sets a consistent font size for all sections */
+}
+
+/* Styles for the header section */
+.header {
+    grid-column: 1 / span 12; /* Makes the header span across all 12 columns */
+}
+
+/* Styles for the sidebar section */
+.sidebar {
+    grid-column: 1 / span 3; /* Positions the sidebar in the first 3 columns */
+    grid-row: 2 / span 10; /* Positions the sidebar to span rows 2 through 11 */
+}
+
+/* Styles for the navigation section */
+.navigation {
+    grid-column: 4 / span 6; /* Positions the navigation in columns 4 to 9 */
+    /* Navigation will automatically stay in the first row since no grid-row is defined */
+}
+
+/* Styles for the ads section */
+.ads {
+    grid-column: 10 / span 3; /* Positions the ads section in columns 10 to 12 */
+    grid-row: 2 / span 10; /* Positions the ads section to span rows 2 through 11 */
+}
+
+/* Styles for the main content section */
+.main {
+    grid-column: 4 / span 6; /* Positions the main content in columns 4 to 9 */
+    grid-row: 3 / span 9; /* Positions the main content to span rows 3 through 11 */
+}
+
+/* Styles for the footer section */
+.footer {
+    grid-column: 1 / span 12; /* Makes the footer span across all 12 columns */
+    /* Footer will automatically stay at the bottom of the layout */
+}

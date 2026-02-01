@@ -1,0 +1,21 @@
+#container{
+  height: 300px ;
+  width: 80%;
+  margin: 10px auto;
+  background-color: azure;
+  border: 2px solid black;
+  display: flex;
+  flex-direction:row-reverse;
+  justify-content: flex-end;
+
+} 
+h1{
+    text-align: center;
+}
+#container div  {
+    height: 100px;
+    width: 100px;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+}
